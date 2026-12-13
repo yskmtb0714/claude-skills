@@ -5,10 +5,21 @@ Skills I use every day, cleaned up so they work on your machine too. I don't wri
 | Skill | What it does | Status |
 |---|---|---|
 | [research](plugins/research) | Research before you build. One recommendation with sources, and a test that would prove it wrong. | Out now |
-| tidy | A voice note becomes an X post and a LinkedIn post in your voice, with a script that checks every sentence against your rules. | Next |
-| reply | A short reply in your voice to any post, plus a one-line meaning in your language. | Later |
+| [tidy](plugins/tidy) | A rough note becomes an X post and a LinkedIn post in your voice, with a script that checks every sentence against your rules. | Out now |
+| [reply](plugins/reply) | A short reply in your voice to any post, plus a one-line meaning in your language. | Out now |
 
-Follow [@yusukelp](https://x.com/yusukelp) to hear when the next one is out.
+Install all three at once:
+
+```
+/plugin marketplace add yskmtb0714/claude-skills
+/plugin install research@yusuke-skills
+/plugin install tidy@yusuke-skills
+/plugin install reply@yusuke-skills
+```
+
+tidy and reply share one voice folder (`~/.claude/voice/`), learned once from your real posts. Details in each folder's README.
+
+Follow [@yusukelp](https://x.com/yusukelp) for the next one.
 
 ## research
 

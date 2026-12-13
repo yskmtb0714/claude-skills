@@ -1,0 +1,10 @@
+{
+  "name": "tidy",
+  "version": "1.0.0",
+  "description": "A rough note becomes an X post and a LinkedIn post in your own voice, learned from your real posts, with a local script that checks every sentence.",
+  "author": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
+  "homepage": "https://github.com/yskmtb0714/claude-skills",
+  "repository": "https://github.com/yskmtb0714/claude-skills",
+  "license": "MIT",
+  "keywords": ["writing", "x", "twitter", "linkedin", "voice", "posts"]
+}

@@ -1,12 +1,27 @@
 {
   "name": "yusuke-skills",
-  "owner": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
-  "metadata": { "description": "Claude Code skills I use every day, cleaned up to give away." },
+  "owner": {
+    "name": "Yusuke Matsuba",
+    "url": "https://x.com/yusukelp"
+  },
+  "metadata": {
+    "description": "Claude Code skills I use every day, cleaned up to give away."
+  },
   "plugins": [
     {
       "name": "research",
       "source": "./plugins/research",
       "description": "Research before you build: parallel researchers, a pass that tries to break every claim, one recommendation with sources."
+    },
+    {
+      "name": "tidy",
+      "source": "./plugins/tidy",
+      "description": "A rough note becomes an X post and a LinkedIn post in your own voice, with a local script that checks every sentence."
+    },
+    {
+      "name": "reply",
+      "source": "./plugins/reply",
+      "description": "One short reply in your own voice to any post, plus a one-line meaning in your language."
     }
   ]
 }

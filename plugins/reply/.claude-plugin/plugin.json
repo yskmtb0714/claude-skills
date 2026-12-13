@@ -1,0 +1,10 @@
+{
+  "name": "reply",
+  "version": "1.0.0",
+  "description": "One short reply in your own voice to any post, plus a one-line meaning of their post in your language. Learns your voice from your real posts; a local script checks every sentence.",
+  "author": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
+  "homepage": "https://github.com/yskmtb0714/claude-skills",
+  "repository": "https://github.com/yskmtb0714/claude-skills",
+  "license": "MIT",
+  "keywords": ["writing", "replies", "comments", "x", "linkedin", "voice"]
+}
