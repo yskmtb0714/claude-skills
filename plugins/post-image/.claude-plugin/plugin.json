@@ -1,0 +1,10 @@
+{
+  "name": "post-image",
+  "version": "1.0.0",
+  "description": "Make the picture for an X or LinkedIn post by writing a small web page, rendering it to a PNG, looking at the PNG, and fixing what is wrong until it is good. Free and local, no image model.",
+  "author": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
+  "homepage": "https://github.com/yskmtb0714/claude-skills",
+  "repository": "https://github.com/yskmtb0714/claude-skills",
+  "license": "MIT",
+  "keywords": ["image", "x", "twitter", "linkedin", "design", "html", "png", "posts"]
+}

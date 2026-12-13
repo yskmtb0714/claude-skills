@@ -7,14 +7,16 @@ Skills I use every day, cleaned up so they work on your machine too. I don't wri
 | [research](plugins/research) | Research before you build. One recommendation with sources, and a test that would prove it wrong. | Out now |
 | [tidy](plugins/tidy) | A rough note becomes an X post and a LinkedIn post in your voice, with a script that checks every sentence against your rules. | Out now |
 | [reply](plugins/reply) | A short reply in your voice to any post, plus a one-line meaning in your language. | Out now |
+| [post-image](plugins/post-image) | The picture for a post. Claude draws it as a web page, renders it, looks at it and fixes it until it is good. Free, local, no image model. | Out now |
 
-Install all three at once:
+Install all four at once:
 
 ```
 /plugin marketplace add yskmtb0714/claude-skills
 /plugin install research@yusuke-skills
 /plugin install tidy@yusuke-skills
 /plugin install reply@yusuke-skills
+/plugin install post-image@yusuke-skills
 ```
 
 tidy and reply share one voice folder (`~/.claude/voice/`), learned once from your real posts. Details in each folder's README.

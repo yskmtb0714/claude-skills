@@ -22,6 +22,11 @@
       "name": "reply",
       "source": "./plugins/reply",
       "description": "One short reply in your own voice to any post, plus a one-line meaning in your language."
+    },
+    {
+      "name": "post-image",
+      "source": "./plugins/post-image",
+      "description": "The picture for an X or LinkedIn post: Claude writes a small web page, renders it, looks at it and fixes it until it is good. Free and local."
     }
   ]
 }

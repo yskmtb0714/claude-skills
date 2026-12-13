@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="{{SKILL_DIR}}/assets/base.css">
+<style>
+.wrap{position:absolute;inset:0;padding:60px 64px 0}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.hero{font-weight:700;font-size:450px;letter-spacing:-.065em;line-height:.74;margin-top:34px;margin-left:-8px}
+.key{width:500px;margin-top:30px;display:flex;flex-direction:column;gap:26px}
+.key div{display:flex;align-items:center;gap:18px}
+.key i{flex:none;width:30px;height:30px;border-radius:6px}
+.key b{flex:none;width:62px;font-weight:700;font-size:56px;letter-spacing:-.04em;line-height:1;text-align:left}
+.key span{font-family:GeistMono;font-size:21px;line-height:1.25;color:var(--ink-2)}
+.lead{font-family:GeistMono;font-size:40px;line-height:1.28;margin-top:38px;letter-spacing:-.01em}
+.lead b{font-weight:500;background:linear-gradient(transparent 55%,#f2b13477 55%,#f2b13477 92%,transparent 92%);padding:0 3px}
+.panel{margin-top:34px;background:var(--ink);padding:32px;border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:16px 14px}
+.t svg{display:block;width:100%;height:auto}
+.paid{position:absolute;left:64px;bottom:92px;display:flex;align-items:flex-end;gap:26px}
+.paid .k{font-family:GeistMono;font-size:21px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
+.paid .n{font-weight:700;font-size:170px;letter-spacing:-.05em;line-height:.8}
+.note{position:absolute;right:64px;bottom:116px;width:380px;font-family:Marker;font-size:36px;line-height:1.1;color:var(--red);transform:rotate(-3deg)}
+.arrow{position:absolute;left:430px;bottom:118px;width:185px;height:110px}
+.foot{position:absolute;left:64px;right:64px;bottom:38px;font-family:GeistMono;font-size:20px;color:var(--mute);display:flex;justify-content:space-between}
+</style></head><body>
+<div class="wrap">
+  <div class="top">
+    <div class="hero">9</div>
+    <div class="key">
+      <div><i style="background:var(--amber)"></i><b>4</b><span>said yes</span></div>
+      <div><i style="background:var(--blue)"></i><b>2</b><span>asked a question</span></div>
+      <div><i style="background:var(--sage)"></i><b>3</b><span>said no thanks</span></div>
+      <div><i style="border:2.5px dashed #8a857a"></i><b style="color:var(--mute)">19</b><span>no reply yet</span></div>
+    </div>
+  </div>
+  <div class="lead">of <b>28 people</b> replied to my email<br>before i built anything.</div>
+  <div class="panel"><div class="grid" id="g"></div></div>
+</div>
+<div class="paid"><div class="k">paid</div><div class="n">$0</div></div>
+<svg class="arrow" viewBox="0 0 185 110" preserveAspectRatio="none" fill="none" stroke="#d8402a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M178 84 C 150 22, 90 12, 16 72"/><path d="M16 72 L 38 68 M16 72 L 28 52"/></svg>
+<div class="note">haven't asked<br>for money yet</div>
+<div class="foot"><span>@yourhandle</span><span>SAMPLE NUMBERS · 1 square = 1 email · one question each</span></div>
+<div class="grain"></div>
+<script>
+const order=[...Array(4).fill('amber'),...Array(2).fill('blue'),...Array(3).fill('sage'),...Array(19).fill('none')];
+const col={amber:'#f2b134',blue:'#4f6df0',sage:'#8aa17a'};
+const g=document.getElementById('g');
+order.forEach(k=>{
+  const d=document.createElement('div');d.className='t';
+  if(k==='none'){
+    d.innerHTML=`<svg viewBox="6 20 88 62"><rect x="8" y="22" width="84" height="58" rx="8" fill="none" stroke="#4a443d" stroke-width="3" stroke-dasharray="6 6"/><path d="M10 28 L50 58 L90 28" fill="none" stroke="#4a443d" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round"/></svg>`;
+  }else{
+    const c=col[k];
+    d.innerHTML=`<svg viewBox="6 20 88 62"><rect x="8" y="22" width="84" height="58" rx="8" fill="${c}"/><path d="M10 28 L50 58 L90 28" fill="none" stroke="#141210" stroke-opacity=".55" stroke-width="3.5" stroke-linejoin="round"/></svg>`;
+  }
+  g.appendChild(d);
+});
+</script>
+</body></html>
