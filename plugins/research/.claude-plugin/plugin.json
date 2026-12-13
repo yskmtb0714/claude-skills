@@ -1,0 +1,10 @@
+{
+  "name": "research",
+  "version": "1.0.0",
+  "description": "Research before you build: parallel researcher agents find what already exists, a second pass tries to break every claim, and you get one recommendation with sources.",
+  "author": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
+  "homepage": "https://github.com/yskmtb0714/claude-skills",
+  "repository": "https://github.com/yskmtb0714/claude-skills",
+  "license": "MIT",
+  "keywords": ["research", "build-or-buy", "agents", "verification"]
+}

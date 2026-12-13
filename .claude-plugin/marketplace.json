@@ -1,0 +1,12 @@
+{
+  "name": "yusuke-skills",
+  "owner": { "name": "Yusuke Matsuba", "url": "https://x.com/yusukelp" },
+  "metadata": { "description": "Claude Code skills I use every day, cleaned up to give away." },
+  "plugins": [
+    {
+      "name": "research",
+      "source": "./plugins/research",
+      "description": "Research before you build: parallel researchers, a pass that tries to break every claim, one recommendation with sources."
+    }
+  ]
+}
